@@ -81,6 +81,7 @@ class MainActivity : AppCompatActivity() {
     }
 
 
+
 //    function to initialize interstitial  ads
 fun loadInterstitialAd(){
     val adRequest = AdRequest.Builder().build()
