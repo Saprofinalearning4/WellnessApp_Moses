@@ -1,0 +1,42 @@
+<resources>
+    <string name="app_name">WellnessApp_Moses</string>
+    <string name="meditation">
+        Meditation is a mental practice that trains your attention and
+        awareness, helping you develop clarity, calmness, and emotional balance.\n\n
+        1.Mindfulness meditation\n\n
+        2.Loving-kindness meditation.\n\n
+        3.Guided meditation.\n\n
+        4.Transcendental meditation.\n\n
+    </string>
+    <string name="hydration">
+        BENEFITS OF HYDRATION.\n\n
+        1.Better brain function.\n\n
+        2.Improved physical performance.\n\n
+        3.Supports digestion.\n\n
+        4.Healthier skin.\n\n
+        5.Helps regulate body temperature.\n\n
+    </string>
+    <string name="start_exercise">
+        BENEFITS OF DOING EXERCISE.\n\n
+        1.Stronger heart and lungs.\n\n
+        2.Better strength and endurance.\n\n
+        3.Weight management.\n\n
+        4.Stronger bones and joints.\n\n
+        5.Reduces stress and anxiety.\n\n
+    </string>
+    <string name="daily_motivation">
+        SOME OF THE WAYS TO MAINTAIN DAILY MOTIVATION.\n\n
+        1.Start with clear goals.\n\n
+        2.Create a routine.\n\n
+        3.Track your progress.\n\n
+        4.Reward yourself.\n\n
+        5.Take care of your body.\n\n
+
+    </string>
+    <string name="nutrition_advice">
+        The following food are advised by medical professional:\n\n
+        1.Eat a Balanced Diet.\n\n
+        2.Prioritize Whole Foods.\n\n
+        3.Stay Hydrated.\n\n
+    </string>
+</resources>
